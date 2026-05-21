@@ -1,0 +1,1 @@
+En este ejercicio se añaden nuevos controles además del botón, un Label y un TextField. Al escribir algo en el campo de texto y pulsar el botón, el texto escrito se muestra en la etiqueta usando getText() para leerlo y setText() para ponerlo.
